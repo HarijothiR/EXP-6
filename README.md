@@ -2,7 +2,7 @@
 
 | **Name: Harijothi R** | | **Reg. No.: 26018293** | |
 |---|---|---|---|
-| **Date:2.11.2026** | | **Batch / Section:26ODJ121** | |
+| **Date:2.12.2026** | | **Batch / Section:26ODJ121** | |
 
 ---
 
@@ -52,18 +52,20 @@ In practice, a small residual voltage is observed at the null position due to ca
 **Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
-<img width="365" height="449" alt="image" src="https://github.com/user-attachments/assets/f5eb2a49-8d7c-41fc-b727-809d5789a992" />
+<img width="583" height="475" alt="image" src="https://github.com/user-attachments/assets/0811fb66-613d-483d-a658-eb4effe618a5" />
 
 
 
 ### A. Positive displacement of core
-<img width="1042" height="377" alt="image" src="https://github.com/user-attachments/assets/09960da1-bf42-43a8-88f4-1f0fbef17464" />
 
+
+<img width="1082" height="655" alt="image" src="https://github.com/user-attachments/assets/831caf88-ba1a-4455-95d2-8aab0a126d5d" />
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
-<img width="1142" height="440" alt="image" src="https://github.com/user-attachments/assets/89f93fb8-61bb-4c4b-b6e3-ecf76a55d3d4" />
+<img width="1090" height="640" alt="image" src="https://github.com/user-attachments/assets/f8947172-50f3-4b76-b8f7-116fcea6ee51" />
+
 
 
 **Figure 3:** Virtual Lab – negative displacement of core
@@ -77,31 +79,31 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 |0.5  |0.22 |
-| 2 |1.0  |0.44 |
-| 3 |1.5  |0.66 |
-| 4 |2.0  |0.88 |
-| 5 |2.5  |1.10 |
-| 6 |3.0  |1.32 |
-| 7 |3.5  |1.54 |
-| 8 |4.0  |1.76 |
-| 9 |4.5  |1.98 |
-| 10 |5.0 |2.20 |
+| 1 |1 |+3.79mV|
+| 2 |2 |+7.56mV|
+| 3 |3 |+11.26mV|
+| 4 |4 |+14.88mV|
+| 5 |5 |+18.39mV|
+| 6 |6 |+21.76mV|
+| 7 |7 |+24.95mV|
+| 8 |8 |+27.95mV|
+| 9 |9 |+30.71mV|
+| 10 |10 |+33.22mV|
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 |-0.5  |-0.22 |
-| 2 |-1.0  |-0.44 |
-| 3 |-1.5  |-0.66 |
-| 4 |-2.0  |-0.88 |
-| 5 |-2.5  |-1.10 |
-| 6 |-3.0  |-1.32 |
-| 7 |-3.5  |-1.54 |
-| 8 |-4.0  |-1.76 |
-| 9 |-4.5  |-1.98 |
-| 10 |-5.0 |-2.20 |
+| 1 |1 |-3.79mV|
+| 2 |2 |-7.56mV|
+| 3 |3 |-11.26mV|
+| 4 |4 |-14.88mV|
+| 5 |5 |-18.39mV|
+| 6 |6 |-21.76mV|
+| 7 |7 |-24.95mV|
+| 8 |8 |-27.95mV|
+| 9 |9 |-30.71mV|
+| 10 |10 |-33.22mV|
 
 ## FORMULA
 
